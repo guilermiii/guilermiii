@@ -27,6 +27,7 @@ certificações:
   - Oracle Cloud Infrastructure Certified AI Foundations Associate
   - Oracle Cloud Infrastructure Certified Foundations Associate
   - Oracle Agentic AI Foundations Associate
+  - Magalu Cloud - Fundamentos
 localização: Campo Belo, Minas Gerais 🇧🇷
 ```
 
