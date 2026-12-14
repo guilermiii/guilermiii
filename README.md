@@ -16,6 +16,25 @@
 Oi eu sou o Guilherme, gosto bastante de infraestrutura, missão crítica, DevOps, SRE, Cloud e IA, claro kkk.
 Sou um pedreiro de .yaml e Inteligencia artificial é minha Betoneira que reboca parede sozinha.
 Sou mineiro, se for me chamar pra conversar, senta e espera o café com pão de queijo.
+Tenho vivência com ambientes on-premise de missão crítica na área da saúde e também em ISP.
+Nem por isso deixo a desejar com ambientes Cloud Native.
+
+---
+
+## 🤝 Conecte-se comigo
+
+<div align="center">
+<p>
+  <a href="https://www.linkedin.com/in/guilherme--desouza/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/guilermiii" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+</div>
+
+---
 
 ```yaml
 nome: Guilherme de Souza Mizael de Morais
@@ -156,19 +175,4 @@ localização: Campo Belo, Minas Gerais 🇧🇷
 
 </div>
 
----
 
-## 🤝 Conecte-se comigo
-
-<div align="center">
-<p>
-  <a href="https://www.linkedin.com/in/guilherme--desouza/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/guilermiii" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
-</div>
-
----
