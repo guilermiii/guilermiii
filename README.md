@@ -13,7 +13,9 @@
 
 ## 🧑‍💻 Sobre Mim
 
-Sou o Guilherme, geral me chama de Gui ou Guilermi, gosto de tecnologia, em especial de cloud, devops, sre.
+Oi eu sou o Guilherme, gosto bastante de infraestrutura, missão crítica, DevOps, SRE, Cloud e IA, claro kkk.
+Sou um pedreiro de .yaml e Inteligencia artificial é minha Betoneira que reboca parede sozinha.
+Sou mineiro, se for me chamar pra conversar, senta e espera o café com pão de queijo.
 
 ```yaml
 nome: Guilherme de Souza Mizael de Morais
