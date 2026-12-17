@@ -4,9 +4,17 @@
 
 <div align="center">
 
-### Guilherme de Souza
+### E aí! Eu sou o Guilherme 👋
 
-**DevOps & SRE · Cloud, Kubernetes & Infraestrutura de Missão Crítica**
+**Pedreiro de `.yaml` · DevOps & SRE · Cloud, Kubernetes & Missão Crítica**
+
+<p>
+  <a href="#-sobre-mim">🤙 Sobre</a> ·
+  <a href="#-projetos-em-destaque">🚀 Projetos</a> ·
+  <a href="#-caixa-de-ferramentas">🧰 Stack</a> ·
+  <a href="#-explore-mais">🐉 Homelab & Jornada</a> ·
+  <a href="#-bora-trocar-uma-ideia">☕ Contato</a>
+</p>
 
 <p>
   <a href="https://www.linkedin.com/in/guilherme--desouza/" target="_blank">
@@ -16,7 +24,7 @@
     <img src="https://img.shields.io/badge/Credly-13%20Badges-1E293B?style=flat-square&logo=credly&logoColor=white" alt="Credly" />
   </a>
   <a href="mailto:guisouzaskill@gmail.com">
-    <img src="https://img.shields.io/badge/Email-guisouzaskill%40gmail.com-0F766E?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Bora%20conversar-0F766E?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -24,26 +32,54 @@
 
 ---
 
-### Sobre
+### 🤙 Sobre mim
 
-Pedreiro de `.yaml` com **3+ anos** sustentando ambientes on-premise de missão crítica (Saúde e Telecom) e construindo arquiteturas **Cloud Native**, **IaC** e **Observabilidade** em AWS, Oracle Cloud e GCP. Mineiro de Campo Belo/MG, movido por automação, homelab bare-metal e engenharia prática com IA.
+```yaml
+dev: Guilherme de Souza Mizael de Morais
+origem: Campo Belo, Minas Gerais 🧀☕
+papel: Pedreiro de .yaml (e a IA é a betoneira que reboca parede sozinha)
+vivência: 3+ anos em missão crítica on-premise (Saúde & Telecom) + Cloud Native
+foco_atual: [Kubernetes, Terraform, Observabilidade, Agentes IA & MCP]
+off_keyboard: [Bola na quadra ⚽, Cavalo no sítio 🐴, Homelab 🐉]
+lema: "Sem desculpas, apenas melhore."
+```
 
 ---
 
-### Projetos em Destaque
+### 🚀 Projetos em Destaque
 
-| Projeto | Arquitetura & Foco | Stack |
+| Projeto | O que rola por lá | Stack |
 | :--- | :--- | :--- |
-| [**eks-express**](https://github.com/guilermiii/eks-express) | Amazon EKS v1.35 modular em 2 stacks Terraform com autoscaling **Karpenter v1**, **AWS WAFv2** e **AMP + AMG** | `AWS` `EKS` `Terraform` `Karpenter` |
-| [**iac-oci**](https://github.com/guilermiii/iac-oci) | Cluster **OKE ARM64 Always Free ($0)** com GitOps **OIDC keyless**, WireGuard Hub e NFSv4 privado | `OCI` `OKE` `Terraform` `OIDC` |
-| [**nsse-iac**](https://github.com/guilermiii/nsse-iac) | Infraestrutura AWS Multi-AZ em stacks Terraform desacopladas com operação Zero-Trust via **AWS SSM** | `AWS` `Terraform` `SSM` `Multi-AZ` |
-| [**monitoring-always-free-oci**](https://github.com/guilermiii/monitoring-always-free-oci) | Auditoria de cotas OCI Always Free 2026 com cache **Redis (`<3ms`)**, detecção de órfãos, Prometheus e **57 testes** | `FastAPI` `React` `Redis` `Prometheus` |
-| [**ACID-lab-mini-ledger**](https://github.com/guilermiii/ACID-lab-mini-ledger) | Motor transacional bancário ACID com partidas dobradas (`Σ = 0`), lock ordenado e idempotência | `Java 25` `Spring Boot` `PostgreSQL` |
-| [**estudo-ai**](https://github.com/guilermiii/estudo-ai) | Laboratório prático de Agentes IA, MCPs, Skills e emulação cloud local sem custo com **Floci** | `AI Agents` `MCP` `Floci` `IaC` |
+| [**eks-express**](https://github.com/guilermiii/eks-express) | Amazon EKS v1.35 modular em 2 stacks Terraform com **Karpenter v1**, **WAFv2** e **AMP + AMG** | `AWS` `EKS` `Terraform` `Karpenter` |
+| [**iac-oci**](https://github.com/guilermiii/iac-oci) | Cluster **OKE ARM64 Always Free ($0)** com GitOps **OIDC keyless**, WireGuard e NFSv4 privado | `OCI` `OKE` `Terraform` `OIDC` |
+| [**nsse-iac**](https://github.com/guilermiii/nsse-iac) | Infra AWS Multi-AZ em stacks Terraform desacopladas + operação Zero-Trust via **AWS SSM** | `AWS` `Terraform` `SSM` `Multi-AZ` |
+| [**monitoring-always-free-oci**](https://github.com/guilermiii/monitoring-always-free-oci) | Auditoria de cotas OCI Always Free 2026 com **Redis (`<3ms`)**, órfãos, Prometheus e **57 testes** | `FastAPI` `React` `Redis` `Prometheus` |
+| [**ACID-lab-mini-ledger**](https://github.com/guilermiii/ACID-lab-mini-ledger) | Motor bancário ACID com partidas dobradas (`Σ = 0`), lock ordenado e idempotência | `Java 25` `Spring Boot` `PostgreSQL` |
+| [**estudo-ai**](https://github.com/guilermiii/estudo-ai) | Lab prático de Agentes IA, MCPs, Skills e emulação cloud local sem custo com **Floci** | `AI Agents` `MCP` `Floci` `IaC` |
+
+<details>
+<summary><b>🗺️ Clique para espiar as arquiteturas (estilo Excalidraw)</b></summary>
+<br/>
+
+**EKS Express — Amazon EKS Modular & Karpenter**
+<p align="center">
+  <a href="https://github.com/guilermiii/eks-express">
+    <img src="https://raw.githubusercontent.com/guilermiii/eks-express/main/docs/img/architecture.svg" alt="Arquitetura EKS Express" width="92%" />
+  </a>
+</p>
+
+**IaC OCI — OKE ARM64 & GitOps Keyless ($0)**
+<p align="center">
+  <a href="https://github.com/guilermiii/iac-oci">
+    <img src="https://raw.githubusercontent.com/guilermiii/iac-oci/main/assets/architecture-2026.svg" alt="Arquitetura IaC OCI" width="92%" />
+  </a>
+</p>
+
+</details>
 
 ---
 
-### Stack
+### 🧰 Caixa de Ferramentas
 
 | Domínio | Tecnologias |
 | :--- | :--- |
@@ -55,17 +91,56 @@ Pedreiro de `.yaml` com **3+ anos** sustentando ambientes on-premise de missão 
 
 ---
 
-### Trajetória, Certificações & Lab
+### 🐉 Explore Mais
 
-- **Experiência**
-  - **Unimed Campo Belo** *(2025 – 2026 · 2 promoções consecutivas)* — Sustentação 24/7 para 140+ unidades, redução de RPO de **24h → 10m** com Veeam, virtualização Proxmox/Hyper-V e monitoramento Zabbix 7 LTS.
-  - **Stratus Telecomunicações** *(2023 – 2024)* — Suporte N1–N3 e diagnóstico avançado em redes de fibra óptica (EPON/GPON) e roteamento IP.
-- **Certificações & Badges** — `LFCA (Linux Foundation)` · `3× Oracle OCI (Foundations, AI, Agentic AI)` · `Magalu Cloud Fundamentos` · `4× Google Cloud Skill Badges (GKE & Networking)` · `Cisco Cybersecurity`.
+<details>
+<summary><b>🐉 Conheça meu "Dragão Chinês" (Homelab Bare-Metal)</b></summary>
+<br/>
+
+```text
+Servidor   : Bare-Metal X99 Enterprise (o famoso dragão chinês)
+CPU        : Intel Xeon E5-2682 v4 (16 Cores / 32 Threads · 40 MB Cache)
+Memória    : 64 GB DDR4 ECC Quad-Channel
+Hypervisor : Proxmox VE 8.x (KVM & LXC)
+Workloads  : Cluster Kubeadm · ArgoCD · Jenkins · Prometheus · Zabbix 7 · Grafana
+             Veeam DR · Floci · Windows Server · GLPI · Chaos Engineering · Retro-Games
+```
+
+> Uso como laboratório de estresse, testes de resiliência e validação de arquiteturas antes de subir pra nuvem.
+
+</details>
+
+<details>
+<summary><b>🧭 Trajetória, Certificações & Formação</b></summary>
+<br/>
+
+- **Unimed Campo Belo** *(2025 – 2026 · 2 promoções consecutivas)* — Sustentação 24/7 para 140+ hospitais, clínicas e laboratórios; redução de RPO de **24h → 10m** com Veeam, migração para Proxmox/Hyper-V e monitoramento com Zabbix 7 LTS.
+- **Stratus Telecomunicações** *(2023 – 2024)* — Suporte N1–N3 e troubleshooting avançado em redes de fibra óptica (EPON/GPON) e roteamento IP.
+- **5 Certificações + Badges ([Credly](https://www.credly.com/users/guilherme-souza.97d0f101))** — `LFCA (Linux Foundation)` · `3× Oracle OCI (Foundations, AI, Agentic AI)` · `Magalu Cloud Fundamentos` · `4× Google Cloud Skill Badges (GKE & Networking)` · `Cisco Cybersecurity`.
 - **Formação** — Bacharelado em **Sistemas de Informação** (UNOPAR, prev. 06/2027) · Técnico em **Informática** (CEFET-MG, concluído).
-- **Homelab Bare-Metal** — Xeon E5-2682 v4 (`16c/32t`) · `64 GB ECC` · Proxmox VE 8 · Cluster Kubeadm, ArgoCD, Prometheus, Zabbix e testes de Chaos Engineering.
+
+</details>
 
 ---
 
+### 🐍 Atividade no GitHub
+
 <p align="center">
-  <sub>☕ Se vier falar de Infraestrutura, Cloud, Kubernetes ou IA, já separa o café com pão de queijo — <i>"Sem desculpas, apenas melhore."</i></sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guilermiii/guilermiii/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/guilermiii/guilermiii/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/guilermiii/guilermiii/output/github-snake.svg" width="100%" />
+  </picture>
 </p>
+
+---
+
+<div align="center">
+
+### ☕ Bora trocar uma ideia?
+
+Se vier falar de **Infraestrutura, Cloud, Kubernetes, Observabilidade ou IA**, senta aí e espera o café com pão de queijo.
+
+<sub><i>"Sem desculpas, apenas melhore."</i></sub>
+
+</div>
