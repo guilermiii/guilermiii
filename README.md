@@ -5,9 +5,9 @@
 ---
 
 ### 🤙 Sobre mim
-Pedreiro de `.yaml` e `.hcl`
+Pedreiro de `.yaml` e `.hcl`, entusiasta de Engenharia de Software.
 Meu relacionamento é de amor e ódio com o Kubernetes.
-Se não tiver token pra torrar amanhã eu me garanto e vc?
+Se não tiver token pra torrar amanhã eu me garanto e vc? Brincadeiras a parte, que Deus abençoe pra não faltar token, minhas apps dependem da cota akakakaka.
 Gosto muito de Engenharia de Software
 Minha cidadezinha natal me permitiu trabalhar em ambientes onpremise e missão crítica, então tenho bastante entendimento e vivencia em virtualização, redes, firewalls, servidores, e outros ai.
 Sim, sou de minas, falo "uai" e gosto de pão de queijo com café. Se oce gosta também, me chama pra conversar que nóis desenrola.
